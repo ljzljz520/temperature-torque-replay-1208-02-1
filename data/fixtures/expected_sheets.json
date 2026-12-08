@@ -1,0 +1,1782 @@
+[
+  {
+    "channel": "temp-1",
+    "digest": "f979014a42522ce426e87dacf60d6919d4aa6b727cd5d4aeee2ed2c8cbd7abc0",
+    "excerpt_id": "2b548299741c40f8a8f480c8fe98c816",
+    "first_point": [
+      0,
+      51.522508733480294
+    ],
+    "last_point": [
+      9,
+      69.96388724743035
+    ],
+    "lower": -20.0,
+    "readings": [
+      {
+        "raw": 51.522508733480294,
+        "timestamp": 0,
+        "unit": "degC",
+        "value": 51.522508733480294,
+        "within_limits": true
+      },
+      {
+        "raw": 73.88754636306406,
+        "timestamp": 1,
+        "unit": "degC",
+        "value": 73.88754636306406,
+        "within_limits": true
+      },
+      {
+        "raw": 54.92668425663831,
+        "timestamp": 2,
+        "unit": "degC",
+        "value": 54.92668425663831,
+        "within_limits": true
+      },
+      {
+        "raw": 74.18748329829947,
+        "timestamp": 3,
+        "unit": "degC",
+        "value": 74.18748329829947,
+        "within_limits": true
+      },
+      {
+        "raw": 24.66428265105086,
+        "timestamp": 4,
+        "unit": "degC",
+        "value": 24.66428265105086,
+        "within_limits": true
+      },
+      {
+        "raw": 66.15198942894952,
+        "timestamp": 5,
+        "unit": "degC",
+        "value": 66.15198942894952,
+        "within_limits": true
+      },
+      {
+        "raw": 13.28249061797132,
+        "timestamp": 6,
+        "unit": "degC",
+        "value": 13.28249061797132,
+        "within_limits": true
+      },
+      {
+        "raw": 52.50182599451891,
+        "timestamp": 7,
+        "unit": "degC",
+        "value": 52.50182599451891,
+        "within_limits": true
+      },
+      {
+        "raw": 63.72955738688492,
+        "timestamp": 8,
+        "unit": "degC",
+        "value": 63.72955738688492,
+        "within_limits": true
+      },
+      {
+        "raw": 69.96388724743035,
+        "timestamp": 9,
+        "unit": "degC",
+        "value": 69.96388724743035,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "degC",
+    "upper": 120.0
+  },
+  {
+    "channel": "pressure-2",
+    "digest": "091d265d3d7e6755f545bbca08e025f1e4989c85370c0658fb236e7aae0997ef",
+    "excerpt_id": "78182ea6e8be44c6b59a9cc3d252563b",
+    "first_point": [
+      10,
+      289.36994435748454
+    ],
+    "last_point": [
+      19,
+      145.61529145776842
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 289.36994435748454,
+        "timestamp": 10,
+        "unit": "kPa",
+        "value": 154.68497217874227,
+        "within_limits": true
+      },
+      {
+        "raw": 265.04925659863443,
+        "timestamp": 11,
+        "unit": "kPa",
+        "value": 142.52462829931721,
+        "within_limits": true
+      },
+      {
+        "raw": 199.0427158066606,
+        "timestamp": 12,
+        "unit": "kPa",
+        "value": 109.5213579033303,
+        "within_limits": true
+      },
+      {
+        "raw": 276.43050241613616,
+        "timestamp": 13,
+        "unit": "kPa",
+        "value": 148.21525120806808,
+        "within_limits": true
+      },
+      {
+        "raw": 295.45446600406706,
+        "timestamp": 14,
+        "unit": "kPa",
+        "value": 157.72723300203353,
+        "within_limits": true
+      },
+      {
+        "raw": 165.42527616759662,
+        "timestamp": 15,
+        "unit": "kPa",
+        "value": 92.71263808379831,
+        "within_limits": true
+      },
+      {
+        "raw": 10.50045514670235,
+        "timestamp": 16,
+        "unit": "kPa",
+        "value": 15.250227573351175,
+        "within_limits": true
+      },
+      {
+        "raw": 84.33084652479533,
+        "timestamp": 17,
+        "unit": "kPa",
+        "value": 52.16542326239767,
+        "within_limits": true
+      },
+      {
+        "raw": 45.933186316762374,
+        "timestamp": 18,
+        "unit": "kPa",
+        "value": 32.96659315838119,
+        "within_limits": true
+      },
+      {
+        "raw": 145.61529145776842,
+        "timestamp": 19,
+        "unit": "kPa",
+        "value": 82.80764572888421,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "kPa",
+    "upper": 250.0
+  },
+  {
+    "channel": "flow-3",
+    "digest": "051dea870b2a1973f1ac175541e035decb07e32753d71dab8ede8887503f478f",
+    "excerpt_id": "4093ba49f48f453ab1ec39670d43a3b1",
+    "first_point": [
+      20,
+      172.03559292306176
+    ],
+    "last_point": [
+      29,
+      167.5501997645072
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 172.03559292306176,
+        "timestamp": 20,
+        "unit": "L/s",
+        "value": 339.0711858461235,
+        "within_limits": true
+      },
+      {
+        "raw": 16.974151535635656,
+        "timestamp": 21,
+        "unit": "L/s",
+        "value": 28.94830307127131,
+        "within_limits": true
+      },
+      {
+        "raw": 157.68656285290297,
+        "timestamp": 22,
+        "unit": "L/s",
+        "value": 310.37312570580593,
+        "within_limits": true
+      },
+      {
+        "raw": 121.12166936357076,
+        "timestamp": 23,
+        "unit": "L/s",
+        "value": 237.24333872714152,
+        "within_limits": true
+      },
+      {
+        "raw": 133.87868741116765,
+        "timestamp": 24,
+        "unit": "L/s",
+        "value": 262.7573748223353,
+        "within_limits": true
+      },
+      {
+        "raw": 14.122470815913067,
+        "timestamp": 25,
+        "unit": "L/s",
+        "value": 23.244941631826133,
+        "within_limits": true
+      },
+      {
+        "raw": 8.776457780931214,
+        "timestamp": 26,
+        "unit": "L/s",
+        "value": 12.552915561862427,
+        "within_limits": true
+      },
+      {
+        "raw": 70.46107031467766,
+        "timestamp": 27,
+        "unit": "L/s",
+        "value": 135.9221406293553,
+        "within_limits": true
+      },
+      {
+        "raw": 148.365398723524,
+        "timestamp": 28,
+        "unit": "L/s",
+        "value": 291.730797447048,
+        "within_limits": true
+      },
+      {
+        "raw": 167.5501997645072,
+        "timestamp": 29,
+        "unit": "L/s",
+        "value": 330.1003995290144,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "L/s",
+    "upper": 400.0
+  },
+  {
+    "channel": "vibration-4",
+    "digest": "72629ccb5e4b144a4d4cd4a8c59f3e35449f77bec3ef99b9a8e67c98228bbb3a",
+    "excerpt_id": "4bb4d476c7454091aa6263c1f018fca6",
+    "first_point": [
+      30,
+      51.380794713753254
+    ],
+    "last_point": [
+      39,
+      79.68051210109907
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 51.380794713753254,
+        "timestamp": 30,
+        "unit": "mm/s",
+        "value": 5.138079471375326,
+        "within_limits": true
+      },
+      {
+        "raw": 91.98389660266145,
+        "timestamp": 31,
+        "unit": "mm/s",
+        "value": 9.198389660266145,
+        "within_limits": true
+      },
+      {
+        "raw": 207.42507548987848,
+        "timestamp": 32,
+        "unit": "mm/s",
+        "value": 20.74250754898785,
+        "within_limits": true
+      },
+      {
+        "raw": 128.28685524433115,
+        "timestamp": 33,
+        "unit": "mm/s",
+        "value": 12.828685524433116,
+        "within_limits": true
+      },
+      {
+        "raw": 462.01022721840593,
+        "timestamp": 34,
+        "unit": "mm/s",
+        "value": 46.201022721840594,
+        "within_limits": true
+      },
+      {
+        "raw": 321.9557046516462,
+        "timestamp": 35,
+        "unit": "mm/s",
+        "value": 32.19557046516462,
+        "within_limits": true
+      },
+      {
+        "raw": 452.80968931735856,
+        "timestamp": 36,
+        "unit": "mm/s",
+        "value": 45.280968931735856,
+        "within_limits": true
+      },
+      {
+        "raw": 167.2583411862061,
+        "timestamp": 37,
+        "unit": "mm/s",
+        "value": 16.72583411862061,
+        "within_limits": true
+      },
+      {
+        "raw": 476.0954159020707,
+        "timestamp": 38,
+        "unit": "mm/s",
+        "value": 47.60954159020707,
+        "within_limits": true
+      },
+      {
+        "raw": 79.68051210109907,
+        "timestamp": 39,
+        "unit": "mm/s",
+        "value": 7.968051210109907,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "mm/s",
+    "upper": 50.0
+  },
+  {
+    "channel": "temp-1",
+    "digest": "1a1312e855355b8a555f7344d5e8f544712f8a2820ca222ad8802bd59afecf2a",
+    "excerpt_id": "fd5e13e541c14ff398283e447c6d3377",
+    "first_point": [
+      40,
+      19.53418988521959
+    ],
+    "last_point": [
+      49,
+      18.301711794202056
+    ],
+    "lower": -20.0,
+    "readings": [
+      {
+        "raw": 19.53418988521959,
+        "timestamp": 40,
+        "unit": "degC",
+        "value": 19.53418988521959,
+        "within_limits": true
+      },
+      {
+        "raw": 82.07368715855839,
+        "timestamp": 41,
+        "unit": "degC",
+        "value": 82.07368715855839,
+        "within_limits": true
+      },
+      {
+        "raw": -10.66021447421223,
+        "timestamp": 42,
+        "unit": "degC",
+        "value": -10.66021447421223,
+        "within_limits": true
+      },
+      {
+        "raw": -16.477623566010962,
+        "timestamp": 43,
+        "unit": "degC",
+        "value": -16.477623566010962,
+        "within_limits": true
+      },
+      {
+        "raw": 24.2530313077891,
+        "timestamp": 44,
+        "unit": "degC",
+        "value": 24.2530313077891,
+        "within_limits": true
+      },
+      {
+        "raw": 9.119000109695858,
+        "timestamp": 45,
+        "unit": "degC",
+        "value": 9.119000109695858,
+        "within_limits": true
+      },
+      {
+        "raw": 96.75326126440325,
+        "timestamp": 46,
+        "unit": "degC",
+        "value": 96.75326126440325,
+        "within_limits": true
+      },
+      {
+        "raw": 3.929360349271743,
+        "timestamp": 47,
+        "unit": "degC",
+        "value": 3.929360349271743,
+        "within_limits": true
+      },
+      {
+        "raw": 103.97673422939012,
+        "timestamp": 48,
+        "unit": "degC",
+        "value": 103.97673422939012,
+        "within_limits": true
+      },
+      {
+        "raw": 18.301711794202056,
+        "timestamp": 49,
+        "unit": "degC",
+        "value": 18.301711794202056,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "degC",
+    "upper": 120.0
+  },
+  {
+    "channel": "pressure-2",
+    "digest": "0798f18f72ce11c7c54af2f22ff3d56cddbfbeba04b5dbd7fb98aa05b6b25f14",
+    "excerpt_id": "694466d7e82f4391adace50c6c22f6bd",
+    "first_point": [
+      50,
+      189.53607914299133
+    ],
+    "last_point": [
+      59,
+      350.6699102353282
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 189.53607914299133,
+        "timestamp": 50,
+        "unit": "kPa",
+        "value": 104.76803957149566,
+        "within_limits": true
+      },
+      {
+        "raw": 384.0463414099582,
+        "timestamp": 51,
+        "unit": "kPa",
+        "value": 202.0231707049791,
+        "within_limits": true
+      },
+      {
+        "raw": 92.87865324364596,
+        "timestamp": 52,
+        "unit": "kPa",
+        "value": 56.43932662182298,
+        "within_limits": true
+      },
+      {
+        "raw": 269.84689652131874,
+        "timestamp": 53,
+        "unit": "kPa",
+        "value": 144.92344826065937,
+        "within_limits": true
+      },
+      {
+        "raw": 152.98014130659317,
+        "timestamp": 54,
+        "unit": "kPa",
+        "value": 86.49007065329658,
+        "within_limits": true
+      },
+      {
+        "raw": 54.557800020832445,
+        "timestamp": 55,
+        "unit": "kPa",
+        "value": 37.27890001041622,
+        "within_limits": true
+      },
+      {
+        "raw": 209.10868472244735,
+        "timestamp": 56,
+        "unit": "kPa",
+        "value": 114.55434236122368,
+        "within_limits": true
+      },
+      {
+        "raw": 273.89064366546614,
+        "timestamp": 57,
+        "unit": "kPa",
+        "value": 146.94532183273307,
+        "within_limits": true
+      },
+      {
+        "raw": 347.32303466062564,
+        "timestamp": 58,
+        "unit": "kPa",
+        "value": 183.66151733031282,
+        "within_limits": true
+      },
+      {
+        "raw": 350.6699102353282,
+        "timestamp": 59,
+        "unit": "kPa",
+        "value": 185.3349551176641,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "kPa",
+    "upper": 250.0
+  },
+  {
+    "channel": "flow-3",
+    "digest": "381848ae268bcfa1361b73856c1391a3b4066a38e64faf8fb3532b21796b20c0",
+    "excerpt_id": "7a465ec1941948e1acdd279ebff6c1a3",
+    "first_point": [
+      60,
+      101.36450591678897
+    ],
+    "last_point": [
+      69,
+      46.95854841640914
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 101.36450591678897,
+        "timestamp": 60,
+        "unit": "L/s",
+        "value": 197.72901183357794,
+        "within_limits": true
+      },
+      {
+        "raw": 116.81879987268861,
+        "timestamp": 61,
+        "unit": "L/s",
+        "value": 228.63759974537723,
+        "within_limits": true
+      },
+      {
+        "raw": 156.62296486723525,
+        "timestamp": 62,
+        "unit": "L/s",
+        "value": 308.2459297344705,
+        "within_limits": true
+      },
+      {
+        "raw": 106.78717167915251,
+        "timestamp": 63,
+        "unit": "L/s",
+        "value": 208.57434335830501,
+        "within_limits": true
+      },
+      {
+        "raw": 134.05638103576004,
+        "timestamp": 64,
+        "unit": "L/s",
+        "value": 263.1127620715201,
+        "within_limits": true
+      },
+      {
+        "raw": 133.31606869606927,
+        "timestamp": 65,
+        "unit": "L/s",
+        "value": 261.63213739213853,
+        "within_limits": true
+      },
+      {
+        "raw": 31.598278119465558,
+        "timestamp": 66,
+        "unit": "L/s",
+        "value": 58.196556238931116,
+        "within_limits": true
+      },
+      {
+        "raw": 29.876079750911234,
+        "timestamp": 67,
+        "unit": "L/s",
+        "value": 54.75215950182247,
+        "within_limits": true
+      },
+      {
+        "raw": 192.01472464946377,
+        "timestamp": 68,
+        "unit": "L/s",
+        "value": 379.02944929892755,
+        "within_limits": true
+      },
+      {
+        "raw": 46.95854841640914,
+        "timestamp": 69,
+        "unit": "L/s",
+        "value": 88.91709683281827,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "L/s",
+    "upper": 400.0
+  },
+  {
+    "channel": "vibration-4",
+    "digest": "183fcd6782a97165d0f026212bc7b2050d1f82f6eba71c9268ef38fc493465f6",
+    "excerpt_id": "7351e6aa2985421d9a591ef667753f65",
+    "first_point": [
+      70,
+      10.031130901872025
+    ],
+    "last_point": [
+      79,
+      444.4108203733235
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 10.031130901872025,
+        "timestamp": 70,
+        "unit": "mm/s",
+        "value": 1.0031130901872025,
+        "within_limits": true
+      },
+      {
+        "raw": 69.89548820677567,
+        "timestamp": 71,
+        "unit": "mm/s",
+        "value": 6.989548820677567,
+        "within_limits": true
+      },
+      {
+        "raw": 166.91439888041032,
+        "timestamp": 72,
+        "unit": "mm/s",
+        "value": 16.69143988804103,
+        "within_limits": true
+      },
+      {
+        "raw": 241.1662389193184,
+        "timestamp": 73,
+        "unit": "mm/s",
+        "value": 24.11662389193184,
+        "within_limits": true
+      },
+      {
+        "raw": 21.08096286135588,
+        "timestamp": 74,
+        "unit": "mm/s",
+        "value": 2.108096286135588,
+        "within_limits": true
+      },
+      {
+        "raw": 474.85951744290264,
+        "timestamp": 75,
+        "unit": "mm/s",
+        "value": 47.48595174429027,
+        "within_limits": true
+      },
+      {
+        "raw": 47.02241140682787,
+        "timestamp": 76,
+        "unit": "mm/s",
+        "value": 4.702241140682787,
+        "within_limits": true
+      },
+      {
+        "raw": 146.72724576428698,
+        "timestamp": 77,
+        "unit": "mm/s",
+        "value": 14.672724576428699,
+        "within_limits": true
+      },
+      {
+        "raw": 163.5963599140961,
+        "timestamp": 78,
+        "unit": "mm/s",
+        "value": 16.35963599140961,
+        "within_limits": true
+      },
+      {
+        "raw": 444.4108203733235,
+        "timestamp": 79,
+        "unit": "mm/s",
+        "value": 44.44108203733235,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "mm/s",
+    "upper": 50.0
+  },
+  {
+    "channel": "temp-1",
+    "digest": "214c99cc02d2c6764d2244c97d199e21cef698a73ac757a1acc6ac34dc3fcc72",
+    "excerpt_id": "00286c1c6cf44b33a0509111c3f05b36",
+    "first_point": [
+      80,
+      105.1819862403575
+    ],
+    "last_point": [
+      89,
+      80.13253534116316
+    ],
+    "lower": -20.0,
+    "readings": [
+      {
+        "raw": 105.1819862403575,
+        "timestamp": 80,
+        "unit": "degC",
+        "value": 105.1819862403575,
+        "within_limits": true
+      },
+      {
+        "raw": -3.208354046135989,
+        "timestamp": 81,
+        "unit": "degC",
+        "value": -3.208354046135989,
+        "within_limits": true
+      },
+      {
+        "raw": 0.6238297302731013,
+        "timestamp": 82,
+        "unit": "degC",
+        "value": 0.6238297302731013,
+        "within_limits": true
+      },
+      {
+        "raw": 36.98665990676204,
+        "timestamp": 83,
+        "unit": "degC",
+        "value": 36.98665990676204,
+        "within_limits": true
+      },
+      {
+        "raw": -17.61311717277066,
+        "timestamp": 84,
+        "unit": "degC",
+        "value": -17.61311717277066,
+        "within_limits": true
+      },
+      {
+        "raw": 0.6738780779146154,
+        "timestamp": 85,
+        "unit": "degC",
+        "value": 0.6738780779146154,
+        "within_limits": true
+      },
+      {
+        "raw": 92.6942801308522,
+        "timestamp": 86,
+        "unit": "degC",
+        "value": 92.6942801308522,
+        "within_limits": true
+      },
+      {
+        "raw": 26.296625183358998,
+        "timestamp": 87,
+        "unit": "degC",
+        "value": 26.296625183358998,
+        "within_limits": true
+      },
+      {
+        "raw": 63.84795151692714,
+        "timestamp": 88,
+        "unit": "degC",
+        "value": 63.84795151692714,
+        "within_limits": true
+      },
+      {
+        "raw": 80.13253534116316,
+        "timestamp": 89,
+        "unit": "degC",
+        "value": 80.13253534116316,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "degC",
+    "upper": 120.0
+  },
+  {
+    "channel": "pressure-2",
+    "digest": "8dd71c599340156c8639b56ee96fe03a68c0b5f7ca767597f5a9532fcd26f928",
+    "excerpt_id": "7a8649cf427342efa819a1dcce8645f7",
+    "first_point": [
+      90,
+      241.79449721436663
+    ],
+    "last_point": [
+      99,
+      38.23602623684292
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 241.79449721436663,
+        "timestamp": 90,
+        "unit": "kPa",
+        "value": 130.89724860718331,
+        "within_limits": true
+      },
+      {
+        "raw": 60.535831624366324,
+        "timestamp": 91,
+        "unit": "kPa",
+        "value": 40.26791581218316,
+        "within_limits": true
+      },
+      {
+        "raw": 3.282102631716249,
+        "timestamp": 92,
+        "unit": "kPa",
+        "value": 11.641051315858125,
+        "within_limits": true
+      },
+      {
+        "raw": 374.0179139441972,
+        "timestamp": 93,
+        "unit": "kPa",
+        "value": 197.0089569720986,
+        "within_limits": true
+      },
+      {
+        "raw": 267.41649025006006,
+        "timestamp": 94,
+        "unit": "kPa",
+        "value": 143.70824512503003,
+        "within_limits": true
+      },
+      {
+        "raw": 311.80811650942564,
+        "timestamp": 95,
+        "unit": "kPa",
+        "value": 165.90405825471282,
+        "within_limits": true
+      },
+      {
+        "raw": 116.01931034624369,
+        "timestamp": 96,
+        "unit": "kPa",
+        "value": 68.00965517312184,
+        "within_limits": true
+      },
+      {
+        "raw": 98.35262558201588,
+        "timestamp": 97,
+        "unit": "kPa",
+        "value": 59.17631279100794,
+        "within_limits": true
+      },
+      {
+        "raw": 64.18325304661434,
+        "timestamp": 98,
+        "unit": "kPa",
+        "value": 42.09162652330717,
+        "within_limits": true
+      },
+      {
+        "raw": 38.23602623684292,
+        "timestamp": 99,
+        "unit": "kPa",
+        "value": 29.11801311842146,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "kPa",
+    "upper": 250.0
+  },
+  {
+    "channel": "flow-3",
+    "digest": "4ea46769105a5e49f092fbd919d7113fd1ba0bdab619aca5f330246e6c23bf2f",
+    "excerpt_id": "52fb2b044e3b49c99251e666fbd6a885",
+    "first_point": [
+      100,
+      122.18436908557145
+    ],
+    "last_point": [
+      109,
+      174.62303803859965
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 122.18436908557145,
+        "timestamp": 100,
+        "unit": "L/s",
+        "value": 239.3687381711429,
+        "within_limits": true
+      },
+      {
+        "raw": 25.007902231404856,
+        "timestamp": 101,
+        "unit": "L/s",
+        "value": 45.01580446280971,
+        "within_limits": true
+      },
+      {
+        "raw": 110.69081866598586,
+        "timestamp": 102,
+        "unit": "L/s",
+        "value": 216.38163733197172,
+        "within_limits": true
+      },
+      {
+        "raw": 20.136457092733348,
+        "timestamp": 103,
+        "unit": "L/s",
+        "value": 35.272914185466696,
+        "within_limits": true
+      },
+      {
+        "raw": 42.210024279226964,
+        "timestamp": 104,
+        "unit": "L/s",
+        "value": 79.42004855845393,
+        "within_limits": true
+      },
+      {
+        "raw": 156.1604128446133,
+        "timestamp": 105,
+        "unit": "L/s",
+        "value": 307.3208256892266,
+        "within_limits": true
+      },
+      {
+        "raw": 72.15417019760855,
+        "timestamp": 106,
+        "unit": "L/s",
+        "value": 139.3083403952171,
+        "within_limits": true
+      },
+      {
+        "raw": 73.72710655096478,
+        "timestamp": 107,
+        "unit": "L/s",
+        "value": 142.45421310192955,
+        "within_limits": true
+      },
+      {
+        "raw": 51.14803791849969,
+        "timestamp": 108,
+        "unit": "L/s",
+        "value": 97.29607583699938,
+        "within_limits": true
+      },
+      {
+        "raw": 174.62303803859965,
+        "timestamp": 109,
+        "unit": "L/s",
+        "value": 344.2460760771993,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "L/s",
+    "upper": 400.0
+  },
+  {
+    "channel": "vibration-4",
+    "digest": "7a0a2dd9d1e3823d66fc423e706d0ff52527eb4bb157afb35997546912e1bbac",
+    "excerpt_id": "a8ec3f09b9f24c7a8c15d387c0ef066a",
+    "first_point": [
+      110,
+      428.9286879652794
+    ],
+    "last_point": [
+      119,
+      267.03357371996634
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 428.9286879652794,
+        "timestamp": 110,
+        "unit": "mm/s",
+        "value": 42.89286879652794,
+        "within_limits": true
+      },
+      {
+        "raw": 297.82046086397185,
+        "timestamp": 111,
+        "unit": "mm/s",
+        "value": 29.782046086397187,
+        "within_limits": true
+      },
+      {
+        "raw": 91.32244116666102,
+        "timestamp": 112,
+        "unit": "mm/s",
+        "value": 9.132244116666103,
+        "within_limits": true
+      },
+      {
+        "raw": 356.79032187176784,
+        "timestamp": 113,
+        "unit": "mm/s",
+        "value": 35.67903218717679,
+        "within_limits": true
+      },
+      {
+        "raw": 301.92364665272066,
+        "timestamp": 114,
+        "unit": "mm/s",
+        "value": 30.192364665272066,
+        "within_limits": true
+      },
+      {
+        "raw": 329.98883345482125,
+        "timestamp": 115,
+        "unit": "mm/s",
+        "value": 32.99888334548213,
+        "within_limits": true
+      },
+      {
+        "raw": 172.51847255225456,
+        "timestamp": 116,
+        "unit": "mm/s",
+        "value": 17.251847255225456,
+        "within_limits": true
+      },
+      {
+        "raw": 343.6892343885103,
+        "timestamp": 117,
+        "unit": "mm/s",
+        "value": 34.36892343885103,
+        "within_limits": true
+      },
+      {
+        "raw": 184.88557752651133,
+        "timestamp": 118,
+        "unit": "mm/s",
+        "value": 18.488557752651133,
+        "within_limits": true
+      },
+      {
+        "raw": 267.03357371996634,
+        "timestamp": 119,
+        "unit": "mm/s",
+        "value": 26.703357371996635,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "mm/s",
+    "upper": 50.0
+  },
+  {
+    "channel": "temp-1",
+    "digest": "8492dfd61590f9ea78bad90ce03886afeabc551d219ecfd0b5672a687d273299",
+    "excerpt_id": "ece5ea1335954ec8b013dcf7db4983ee",
+    "first_point": [
+      120,
+      7.477098359620822
+    ],
+    "last_point": [
+      129,
+      114.13124598116036
+    ],
+    "lower": -20.0,
+    "readings": [
+      {
+        "raw": 7.477098359620822,
+        "timestamp": 120,
+        "unit": "degC",
+        "value": 7.477098359620822,
+        "within_limits": true
+      },
+      {
+        "raw": 24.2847724497947,
+        "timestamp": 121,
+        "unit": "degC",
+        "value": 24.2847724497947,
+        "within_limits": true
+      },
+      {
+        "raw": 86.42010426800492,
+        "timestamp": 122,
+        "unit": "degC",
+        "value": 86.42010426800492,
+        "within_limits": true
+      },
+      {
+        "raw": 48.19001833915139,
+        "timestamp": 123,
+        "unit": "degC",
+        "value": 48.19001833915139,
+        "within_limits": true
+      },
+      {
+        "raw": 114.23734588635395,
+        "timestamp": 124,
+        "unit": "degC",
+        "value": 114.23734588635395,
+        "within_limits": true
+      },
+      {
+        "raw": 75.71889913423468,
+        "timestamp": 125,
+        "unit": "degC",
+        "value": 75.71889913423468,
+        "within_limits": true
+      },
+      {
+        "raw": -14.747972396502345,
+        "timestamp": 126,
+        "unit": "degC",
+        "value": -14.747972396502345,
+        "within_limits": true
+      },
+      {
+        "raw": 8.076775117686246,
+        "timestamp": 127,
+        "unit": "degC",
+        "value": 8.076775117686246,
+        "within_limits": true
+      },
+      {
+        "raw": 91.80031991294189,
+        "timestamp": 128,
+        "unit": "degC",
+        "value": 91.80031991294189,
+        "within_limits": true
+      },
+      {
+        "raw": 114.13124598116036,
+        "timestamp": 129,
+        "unit": "degC",
+        "value": 114.13124598116036,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "degC",
+    "upper": 120.0
+  },
+  {
+    "channel": "pressure-2",
+    "digest": "2ad4e181e45bdd4704b59fae0bfcb9e701065eb8d031fbd493c7d24cdde7bade",
+    "excerpt_id": "7397a0a0912b4a44bfb7ca6748ba6c4b",
+    "first_point": [
+      130,
+      95.23660510943188
+    ],
+    "last_point": [
+      139,
+      332.4267813095886
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 95.23660510943188,
+        "timestamp": 130,
+        "unit": "kPa",
+        "value": 57.61830255471594,
+        "within_limits": true
+      },
+      {
+        "raw": 143.1004954379,
+        "timestamp": 131,
+        "unit": "kPa",
+        "value": 81.55024771895,
+        "within_limits": true
+      },
+      {
+        "raw": 64.63503307947883,
+        "timestamp": 132,
+        "unit": "kPa",
+        "value": 42.317516539739415,
+        "within_limits": true
+      },
+      {
+        "raw": 254.86101474515277,
+        "timestamp": 133,
+        "unit": "kPa",
+        "value": 137.4305073725764,
+        "within_limits": true
+      },
+      {
+        "raw": 426.9150321349991,
+        "timestamp": 134,
+        "unit": "kPa",
+        "value": 223.45751606749954,
+        "within_limits": true
+      },
+      {
+        "raw": 314.40227526413685,
+        "timestamp": 135,
+        "unit": "kPa",
+        "value": 167.20113763206842,
+        "within_limits": true
+      },
+      {
+        "raw": 135.35964269511362,
+        "timestamp": 136,
+        "unit": "kPa",
+        "value": 77.67982134755681,
+        "within_limits": true
+      },
+      {
+        "raw": 474.80355752198165,
+        "timestamp": 137,
+        "unit": "kPa",
+        "value": 247.40177876099082,
+        "within_limits": true
+      },
+      {
+        "raw": 403.2069279434358,
+        "timestamp": 138,
+        "unit": "kPa",
+        "value": 211.6034639717179,
+        "within_limits": true
+      },
+      {
+        "raw": 332.4267813095886,
+        "timestamp": 139,
+        "unit": "kPa",
+        "value": 176.2133906547943,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "kPa",
+    "upper": 250.0
+  },
+  {
+    "channel": "flow-3",
+    "digest": "158c0882aac9b45477fc0cb5929317997d80089b86bf8dd38b5c5d148e7d66b5",
+    "excerpt_id": "2b3e8a3498944eecbbe2d52b5b2df903",
+    "first_point": [
+      140,
+      51.01412103928616
+    ],
+    "last_point": [
+      149,
+      66.91122346110313
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 51.01412103928616,
+        "timestamp": 140,
+        "unit": "L/s",
+        "value": 97.02824207857232,
+        "within_limits": true
+      },
+      {
+        "raw": 163.7885415761802,
+        "timestamp": 141,
+        "unit": "L/s",
+        "value": 322.5770831523604,
+        "within_limits": true
+      },
+      {
+        "raw": 78.55126407274601,
+        "timestamp": 142,
+        "unit": "L/s",
+        "value": 152.10252814549202,
+        "within_limits": true
+      },
+      {
+        "raw": 96.77241297888682,
+        "timestamp": 143,
+        "unit": "L/s",
+        "value": 188.54482595777364,
+        "within_limits": true
+      },
+      {
+        "raw": 157.4661644028967,
+        "timestamp": 144,
+        "unit": "L/s",
+        "value": 309.9323288057934,
+        "within_limits": true
+      },
+      {
+        "raw": 197.38577181119177,
+        "timestamp": 145,
+        "unit": "L/s",
+        "value": 389.77154362238355,
+        "within_limits": true
+      },
+      {
+        "raw": 36.16458019572513,
+        "timestamp": 146,
+        "unit": "L/s",
+        "value": 67.32916039145026,
+        "within_limits": true
+      },
+      {
+        "raw": 39.02638118889402,
+        "timestamp": 147,
+        "unit": "L/s",
+        "value": 73.05276237778804,
+        "within_limits": true
+      },
+      {
+        "raw": 115.7451343602818,
+        "timestamp": 148,
+        "unit": "L/s",
+        "value": 226.4902687205636,
+        "within_limits": true
+      },
+      {
+        "raw": 66.91122346110313,
+        "timestamp": 149,
+        "unit": "L/s",
+        "value": 128.82244692220627,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "L/s",
+    "upper": 400.0
+  },
+  {
+    "channel": "vibration-4",
+    "digest": "2d19f5c92fa3ae8a15650ef82abb0e62dc285f61b26d10d99dff6da1182af008",
+    "excerpt_id": "175987206dd143afa0cdea7b5abaf044",
+    "first_point": [
+      150,
+      96.8068129896643
+    ],
+    "last_point": [
+      159,
+      342.3167551238417
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 96.8068129896643,
+        "timestamp": 150,
+        "unit": "mm/s",
+        "value": 9.68068129896643,
+        "within_limits": true
+      },
+      {
+        "raw": 311.3432673263381,
+        "timestamp": 151,
+        "unit": "mm/s",
+        "value": 31.13432673263381,
+        "within_limits": true
+      },
+      {
+        "raw": 92.6987907985556,
+        "timestamp": 152,
+        "unit": "mm/s",
+        "value": 9.269879079855562,
+        "within_limits": true
+      },
+      {
+        "raw": 251.3404792438768,
+        "timestamp": 153,
+        "unit": "mm/s",
+        "value": 25.134047924387684,
+        "within_limits": true
+      },
+      {
+        "raw": 489.050179056601,
+        "timestamp": 154,
+        "unit": "mm/s",
+        "value": 48.9050179056601,
+        "within_limits": true
+      },
+      {
+        "raw": 128.63518960696524,
+        "timestamp": 155,
+        "unit": "mm/s",
+        "value": 12.863518960696524,
+        "within_limits": true
+      },
+      {
+        "raw": 457.205908639818,
+        "timestamp": 156,
+        "unit": "mm/s",
+        "value": 45.720590863981805,
+        "within_limits": true
+      },
+      {
+        "raw": 179.48681367654024,
+        "timestamp": 157,
+        "unit": "mm/s",
+        "value": 17.948681367654025,
+        "within_limits": true
+      },
+      {
+        "raw": 293.6417031797289,
+        "timestamp": 158,
+        "unit": "mm/s",
+        "value": 29.364170317972892,
+        "within_limits": true
+      },
+      {
+        "raw": 342.3167551238417,
+        "timestamp": 159,
+        "unit": "mm/s",
+        "value": 34.23167551238417,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "mm/s",
+    "upper": 50.0
+  },
+  {
+    "channel": "temp-1",
+    "digest": "8b803450af3464b7d325314dfef9c73d2dc7397dbff9222a370bb3597c2af480",
+    "excerpt_id": "1ef8fb61d80e4ab382a24084496442dc",
+    "first_point": [
+      160,
+      36.70989501068218
+    ],
+    "last_point": [
+      169,
+      105.52923850364026
+    ],
+    "lower": -20.0,
+    "readings": [
+      {
+        "raw": 36.70989501068218,
+        "timestamp": 160,
+        "unit": "degC",
+        "value": 36.70989501068218,
+        "within_limits": true
+      },
+      {
+        "raw": 16.98610843194058,
+        "timestamp": 161,
+        "unit": "degC",
+        "value": 16.98610843194058,
+        "within_limits": true
+      },
+      {
+        "raw": 6.1890915043949555,
+        "timestamp": 162,
+        "unit": "degC",
+        "value": 6.1890915043949555,
+        "within_limits": true
+      },
+      {
+        "raw": 18.947302166304638,
+        "timestamp": 163,
+        "unit": "degC",
+        "value": 18.947302166304638,
+        "within_limits": true
+      },
+      {
+        "raw": 102.15264466417216,
+        "timestamp": 164,
+        "unit": "degC",
+        "value": 102.15264466417216,
+        "within_limits": true
+      },
+      {
+        "raw": 25.85383357048044,
+        "timestamp": 165,
+        "unit": "degC",
+        "value": 25.85383357048044,
+        "within_limits": true
+      },
+      {
+        "raw": 82.28902218295396,
+        "timestamp": 166,
+        "unit": "degC",
+        "value": 82.28902218295396,
+        "within_limits": true
+      },
+      {
+        "raw": 0.8963347536944077,
+        "timestamp": 167,
+        "unit": "degC",
+        "value": 0.8963347536944077,
+        "within_limits": true
+      },
+      {
+        "raw": 56.52526905419144,
+        "timestamp": 168,
+        "unit": "degC",
+        "value": 56.52526905419144,
+        "within_limits": true
+      },
+      {
+        "raw": 105.52923850364026,
+        "timestamp": 169,
+        "unit": "degC",
+        "value": 105.52923850364026,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "degC",
+    "upper": 120.0
+  },
+  {
+    "channel": "pressure-2",
+    "digest": "147416ecced3cd0c36f432ef21584d5aef9113e22998da7001245e393f0eb419",
+    "excerpt_id": "149ef40e3b6945b9b80a898a49921044",
+    "first_point": [
+      170,
+      242.7201077273184
+    ],
+    "last_point": [
+      179,
+      7.500247865166344
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 242.7201077273184,
+        "timestamp": 170,
+        "unit": "kPa",
+        "value": 131.3600538636592,
+        "within_limits": true
+      },
+      {
+        "raw": 211.9622937951986,
+        "timestamp": 171,
+        "unit": "kPa",
+        "value": 115.9811468975993,
+        "within_limits": true
+      },
+      {
+        "raw": 351.96968724577044,
+        "timestamp": 172,
+        "unit": "kPa",
+        "value": 185.98484362288522,
+        "within_limits": true
+      },
+      {
+        "raw": 438.0766958045238,
+        "timestamp": 173,
+        "unit": "kPa",
+        "value": 229.0383479022619,
+        "within_limits": true
+      },
+      {
+        "raw": 356.84069401573225,
+        "timestamp": 174,
+        "unit": "kPa",
+        "value": 188.42034700786613,
+        "within_limits": true
+      },
+      {
+        "raw": -5.991199235697824,
+        "timestamp": 175,
+        "unit": "kPa",
+        "value": 7.004400382151088,
+        "within_limits": true
+      },
+      {
+        "raw": 86.58180178968715,
+        "timestamp": 176,
+        "unit": "kPa",
+        "value": 53.290900894843574,
+        "within_limits": true
+      },
+      {
+        "raw": 449.17295539107636,
+        "timestamp": 177,
+        "unit": "kPa",
+        "value": 234.58647769553818,
+        "within_limits": true
+      },
+      {
+        "raw": 292.15227751863506,
+        "timestamp": 178,
+        "unit": "kPa",
+        "value": 156.07613875931753,
+        "within_limits": true
+      },
+      {
+        "raw": 7.500247865166344,
+        "timestamp": 179,
+        "unit": "kPa",
+        "value": 13.750123932583172,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "kPa",
+    "upper": 250.0
+  },
+  {
+    "channel": "flow-3",
+    "digest": "3b08dd11d5972fd71c94b7d01106b33083ec466022147f0832296dd199ed79cb",
+    "excerpt_id": "8e0ac37f7e114768bf2533da05e0bcb8",
+    "first_point": [
+      180,
+      133.4351990401838
+    ],
+    "last_point": [
+      189,
+      49.949846913743016
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 133.4351990401838,
+        "timestamp": 180,
+        "unit": "L/s",
+        "value": 261.8703980803676,
+        "within_limits": true
+      },
+      {
+        "raw": 175.5982871582584,
+        "timestamp": 181,
+        "unit": "L/s",
+        "value": 346.1965743165168,
+        "within_limits": true
+      },
+      {
+        "raw": 65.053198939666,
+        "timestamp": 182,
+        "unit": "L/s",
+        "value": 125.10639787933201,
+        "within_limits": true
+      },
+      {
+        "raw": 181.87509019382816,
+        "timestamp": 183,
+        "unit": "L/s",
+        "value": 358.7501803876563,
+        "within_limits": true
+      },
+      {
+        "raw": 80.92403071844808,
+        "timestamp": 184,
+        "unit": "L/s",
+        "value": 156.84806143689616,
+        "within_limits": true
+      },
+      {
+        "raw": 20.406720669725217,
+        "timestamp": 185,
+        "unit": "L/s",
+        "value": 35.813441339450435,
+        "within_limits": true
+      },
+      {
+        "raw": 192.24871374886737,
+        "timestamp": 186,
+        "unit": "L/s",
+        "value": 379.49742749773475,
+        "within_limits": true
+      },
+      {
+        "raw": 80.92785897654524,
+        "timestamp": 187,
+        "unit": "L/s",
+        "value": 156.85571795309048,
+        "within_limits": true
+      },
+      {
+        "raw": 175.14220853937044,
+        "timestamp": 188,
+        "unit": "L/s",
+        "value": 345.2844170787409,
+        "within_limits": true
+      },
+      {
+        "raw": 49.949846913743016,
+        "timestamp": 189,
+        "unit": "L/s",
+        "value": 94.89969382748603,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "L/s",
+    "upper": 400.0
+  },
+  {
+    "channel": "vibration-4",
+    "digest": "bbc101ef45ae9d8840022a09c629aada5e3ff8a82864262bdf6af741aa9b0113",
+    "excerpt_id": "0fb932893dc241419aaa386fe5c9d9e4",
+    "first_point": [
+      190,
+      353.2224134065861
+    ],
+    "last_point": [
+      199,
+      423.7842017751234
+    ],
+    "lower": 0.0,
+    "readings": [
+      {
+        "raw": 353.2224134065861,
+        "timestamp": 190,
+        "unit": "mm/s",
+        "value": 35.322241340658614,
+        "within_limits": true
+      },
+      {
+        "raw": 83.28562046388463,
+        "timestamp": 191,
+        "unit": "mm/s",
+        "value": 8.328562046388463,
+        "within_limits": true
+      },
+      {
+        "raw": 301.34853285688376,
+        "timestamp": 192,
+        "unit": "mm/s",
+        "value": 30.13485328568838,
+        "within_limits": true
+      },
+      {
+        "raw": 461.4513613109577,
+        "timestamp": 193,
+        "unit": "mm/s",
+        "value": 46.14513613109577,
+        "within_limits": true
+      },
+      {
+        "raw": 423.54558469901275,
+        "timestamp": 194,
+        "unit": "mm/s",
+        "value": 42.35455846990128,
+        "within_limits": true
+      },
+      {
+        "raw": 39.07899109228449,
+        "timestamp": 195,
+        "unit": "mm/s",
+        "value": 3.907899109228449,
+        "within_limits": true
+      },
+      {
+        "raw": 343.7637366455645,
+        "timestamp": 196,
+        "unit": "mm/s",
+        "value": 34.37637366455645,
+        "within_limits": true
+      },
+      {
+        "raw": 27.730769214526614,
+        "timestamp": 197,
+        "unit": "mm/s",
+        "value": 2.7730769214526614,
+        "within_limits": true
+      },
+      {
+        "raw": 189.95248712688323,
+        "timestamp": 198,
+        "unit": "mm/s",
+        "value": 18.995248712688323,
+        "within_limits": true
+      },
+      {
+        "raw": 423.7842017751234,
+        "timestamp": 199,
+        "unit": "mm/s",
+        "value": 42.37842017751234,
+        "within_limits": true
+      }
+    ],
+    "scale_version": 1,
+    "unit": "mm/s",
+    "upper": 50.0
+  }
+]

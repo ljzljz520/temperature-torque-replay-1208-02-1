@@ -1,0 +1,42 @@
+{
+  "flow-3": [
+    {
+      "channel": "flow-3",
+      "gain": 2.0,
+      "offset": -5.0,
+      "unit": "L/s",
+      "valid_from": 0,
+      "version": 1
+    }
+  ],
+  "pressure-2": [
+    {
+      "channel": "pressure-2",
+      "gain": 0.5,
+      "offset": 10.0,
+      "unit": "kPa",
+      "valid_from": 0,
+      "version": 1
+    }
+  ],
+  "temp-1": [
+    {
+      "channel": "temp-1",
+      "gain": 1.0,
+      "offset": 0.0,
+      "unit": "degC",
+      "valid_from": 0,
+      "version": 1
+    }
+  ],
+  "vibration-4": [
+    {
+      "channel": "vibration-4",
+      "gain": 0.1,
+      "offset": 0.0,
+      "unit": "mm/s",
+      "valid_from": 0,
+      "version": 1
+    }
+  ]
+}

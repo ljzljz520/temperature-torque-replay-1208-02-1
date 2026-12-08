@@ -1,0 +1,42 @@
+{
+  "expected": {
+    "flow-3": 1,
+    "pressure-2": 1,
+    "temp-1": 1,
+    "vibration-4": 1
+  },
+  "ranges": {
+    "flow-3": [
+      {
+        "channel": "flow-3",
+        "lower": 0.0,
+        "scale_version": 1,
+        "upper": 400.0
+      }
+    ],
+    "pressure-2": [
+      {
+        "channel": "pressure-2",
+        "lower": 0.0,
+        "scale_version": 1,
+        "upper": 250.0
+      }
+    ],
+    "temp-1": [
+      {
+        "channel": "temp-1",
+        "lower": -20.0,
+        "scale_version": 1,
+        "upper": 120.0
+      }
+    ],
+    "vibration-4": [
+      {
+        "channel": "vibration-4",
+        "lower": 0.0,
+        "scale_version": 1,
+        "upper": 50.0
+      }
+    ]
+  }
+}
